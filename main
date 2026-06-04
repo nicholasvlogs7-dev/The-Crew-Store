@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Crew Merch Store</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f0f0f;
+  color: white;
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: #111;
+  position: sticky;
+  top: 0;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 50px;
+  background: linear-gradient(90deg, #111, #222);
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.btn {
+  padding: 10px 20px;
+  background: white;
+  color: black;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* SECTIONS */
+.section {
+  padding: 30px;
+}
+
+.section h2 {
+  border-left: 5px solid #fff;
+  padding-left: 10px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+/* CARD */
+.card {
+  background: #1a1a1a;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.price {
+  color: #00ff99;
+  font-weight: bold;
+}
+
+button {
+  margin-top: 10px;
+  padding: 8px;
+  width: 100%;
+  border: none;
+  cursor: pointer;
+}
+
+/* CART */
+.cart {
+  position: fixed;
+  right: 10px;
+  top: 70px;
+  background: #222;
+  padding: 10px;
+  width: 200px;
+  border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <div><b>THE CREW</b></div>
+  <div>
+    <a href="#shirts">Shirts</a>
+    <a href="#hoodies">Hoodies</a>
+    <a href="#hats">Hats</a>
+    <a href="#backpacks">Backpacks</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>THE CREW MERCH</h1>
+  <p>Wear the mission. Join the crew.</p>
+  <button class="btn">Shop Now</button>
+</div>
+
+<!-- CART -->
+<div class="cart">
+  <h3>Cart</h3>
+  <ul id="cartList"></ul>
+</div>
+
+<!-- SHIRTS -->
+<div class="section" id="shirts">
+  <h2>👕 Shirts</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Logo Shirt</h3>
+      <p class="price">$19.99</p>
+      <button onclick="addItem('Logo Shirt')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <h3>Nick Green Shirt</h3>
+      <p class="price">$21.99</p>
+      <button onclick="addItem('Nick Green Shirt')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <h3>Shavon Pink Shirt</h3>
+      <p class="price">$21.99</p>
+      <button onclick="addItem('Shavon Pink Shirt')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <h3>Kaisley Red Shirt</h3>
+      <p class="price">$21.99</p>
+      <button onclick="addItem('Kaisley Red Shirt')">Add to Cart</button>
+    </div>
+
+  </div>
+</div>
+
+<!-- HOODIES -->
+<div class="section" id="hoodies">
+  <h2>🧥 Hoodies</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Mystery Hoodie</h3>
+      <p class="price">$39.99</p>
+      <button onclick="addItem('Mystery Hoodie')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <h3>Green Leader Hoodie</h3>
+      <p class="price">$42.99</p>
+      <button onclick="addItem('Green Leader Hoodie')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <h3>Pink Signal Hoodie</h3>
+      <p class="price">$42.99</p>
+      <button onclick="addItem('Pink Signal Hoodie')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <h3>Red Chaos Hoodie</h3>
+      <p class="price">$42.99</p>
+      <button onclick="addItem('Red Chaos Hoodie')">Add to Cart</button>
+    </div>
+
+  </div>
+</div>
+
+<!-- HATS -->
+<div class="section" id="hats">
+  <h2>🧢 Hats</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Logo Snapback</h3>
+      <p class="price">$18.99</p>
+      <button onclick="addItem('Logo Snapback')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <h3>Green Hat</h3>
+      <p class="price">$17.99</p>
+      <button onclick="addItem('Green Hat')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <h3>Pink Hat</h3>
+      <p class="price">$17.99</p>
+      <button onclick="addItem('Pink Hat')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <h3>Red Hat</h3>
+      <p class="price">$17.99</p>
+      <button onclick="addItem('Red Hat')">Add to Cart</button>
+    </div>
+
+  </div>
+</div>
+
+<!-- BACKPACKS -->
+<div class="section" id="backpacks">
+  <h2>🎒 Backpacks</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Mission Backpack</h3>
+      <p class="price">$49.99</p>
+      <button onclick="addItem('Mission Backpack')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <h3>Hacker Pack</h3>
+      <p class="price">$54.99</p>
+      <button onclick="addItem('Hacker Pack')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <h3>Signal Backpack</h3>
+      <p class="price">$54.99</p>
+      <button onclick="addItem('Signal Backpack')">Add to Cart</button>
+    </div>
+
+  </div>
+</div>
+
+<script>
+let cart = [];
+
+function addItem(item) {
+  cart.push(item);
+  renderCart();
+}
+
+function renderCart() {
+  let list = document.getElementById("cartList");
+  list.innerHTML = "";
+
+  cart.forEach(i => {
+    let li = document.createElement("li");
+    li.textContent = i;
+    list.appendChild(li);
+  });
+}
+</script>
+
+</body>
+</html>
